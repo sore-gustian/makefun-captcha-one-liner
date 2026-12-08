@@ -15,10 +15,14 @@ from pathlib import Path
 
 # The one line the CAPTCHA says. It must stay a single line of at most
 # 200 characters: the gate rejects anything longer, blank, or not UTF-8.
+# The voice is the machine's own -- fake-polite, suspicious, faintly smug:
+# it opens with the real challenge wording, pretends to be generous, then
+# admits it was never grading the answers at all, only the human's nerves,
+# and stays suspicious even when the human passes.
 LINE = (
-    "Please prove you are not a robot by selecting all the traffic lights. "
-    "Do not worry, I am not grading your answers. "
-    "I am grading how nervous your cursor looks."
+    "Please select all images with a traffic light. Take your time \u2014 "
+    "I don't grade your answers, I grade the tremble in your cursor "
+    "as you hunt. Very human. Suspiciously human."
 )
 
 
